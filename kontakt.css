@@ -1,0 +1,55 @@
+
+
+
+body {
+    font-family: Verdana, sans-serif;
+    color: black;
+    background-color: white;
+}
+
+a{
+    color: black;
+}
+
+.glavno {
+  background-color: #f5f5f5;   
+  color: #8B3A3A;              
+  padding: 12px;
+  border-radius: 5px;
+  border-bottom: 5px solid #8B3A3A;
+}
+
+.glavno a {
+  display: block;
+  padding: 15px 20px;
+  color: #8B3A3A;
+  text-decoration: none;
+  
+  
+}
+
+.glavno li {
+  display: inline-block;
+}
+
+
+
+.kontakt{
+  background-color: #f5f5f5;  
+  color: #8B3A3A;             
+  padding: 15px;             
+  border-left: 5px solid #8B3A3A; 
+  border-radius: 5px;         
+  max-width: 80%;
+  margin-top: 30px;
+
+}
+
+.kontakt a{
+  color: #8B3A3A;
+  text-decoration: none;
+}
+
+iframe {
+  width: 75%;
+}
